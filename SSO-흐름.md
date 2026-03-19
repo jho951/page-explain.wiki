@@ -1,7 +1,3 @@
-# SSO 전체 구조 다이어그램
-
-이 문서는 아래 3개 저장소를 기준으로 SSO 구조를 한 번에 볼 수 있도록 정리한다.
-
 - `Api-gateway-server`: 외부 진입점, 라우팅, 공통 필터
 - `BackEnd`: `auth-service`, 로그인 / OAuth2 / SSO / JWT 발급
 - `User-server`: `user-service`, 사용자 / 프로필 / 상태 / 역할 관리
