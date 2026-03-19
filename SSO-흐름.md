@@ -13,7 +13,7 @@ flowchart LR
     Redis[(Redis<br/>refresh token / SSO session)]
     AuthDB[(Auth DB<br/>account / credential / audit)]
     UserDB[(User DB<br/>user / profile / social)]
-    OAuth[OAuth2 Provider<br/>Google / Kakao / Naver]
+    OAuth[OAuth2 Provider<br/>Google / Kakao / Naver / GitHub]
 
     Client --> Gateway
     Gateway --> Auth
